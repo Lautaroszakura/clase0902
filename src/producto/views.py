@@ -6,5 +6,5 @@ from . import models
 
 def producto_list(request):
     #Se importa el modelo
-    productos=models.Categoria.objects.all()
+    productos=models.Categoria.objects.all() #Consulta de todos los objetos que se tiene
     return render(request, "producto/producto_list.html", {"productos":productos})

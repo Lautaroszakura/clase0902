@@ -80,3 +80,12 @@
     python manage.py migrate
 
 #Para ver los datos de la db con Django, se creara una vista en producto/views.py
+
+
+#Se debe crear un superusuario, con este se puede crear el control total de una aplicacion
+    python manage.py createsuperuser
+        admin
+
+        123
+
+#Se debe registrar la aplicacion en admin.py

@@ -25,6 +25,6 @@ urlpatterns = [
     path('saludar_con_etiqueta/', views.saludar_con_etiqueta),
     path("dados/",views.tirar_dado),
     path("notas/",views.notas),
-    path("",include("core.urls")),
-    path("producto/",include("producto.urls")),
+    path("",include("core.urls")), #Se incluyen todas las urls de la aplicacion core
+    path("producto/",include("producto.urls")), #Se incluyen todas las urls de la aplicacion producto
 ]

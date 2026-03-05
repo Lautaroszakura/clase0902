@@ -8,13 +8,12 @@
 <body>
     <h1>Productos</h1>
     <ul>
-        {% for producto  in productos %}
-            <li>{{producto}}</li>
-        {% endfor %}
         {% for producto in productos %}
-        {% if producto.descripcion %}
-            <li>{{producto.nombre}} - {{producto.descripcion}}</li>
-        {% endif %}
+            {% if producto.descripcion %}
+                <li>{{producto.nombre}}: {{producto.descripcion}}</li>
+            {% else %}
+                <li>{{producto.nombre}}</li>
+            {% endif %}
         {% endfor %}
     </ul>
     <button><a href="{% url 'core:index' %}">Inicio</a></button>
